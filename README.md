@@ -81,9 +81,10 @@ Run notebooks sequentially (01 → 10). Each notebook mounts Google Drive and re
 
 ## Key Findings
 
-- **H1 (Truth):** Grad-CAM and IG detect the watermark shortcut (4–7× concentration ratios) but understate its importance by ~10× — only ~5.6% of attribution mass falls on the feature that drives 78% of classification flips. This is the first explicit quantification of this understatement gap in medical imaging.
-- **Transfer:** Five clinically motivated regions show concentration ratios of only 1.1–1.8× (vs. the synthetic shortcut's 4–7×), distinguishing normal distributed feature use from shortcut reliance. The SNFT pipeline is, to our knowledge, the first calibrate-then-transfer framework for XAI evaluation.
-- **H2 (Usefulness):** Intervention evidence with gate-passing clinically motivated candidates adds incremental value over confidence alone for risk flagging.
+- **H1 (Truth):** Grad-CAM and IG detect the watermark shortcut (4–7× concentration ratios) but understate its importance by ~10× — only ~5.6% of attribution mass falls on the feature that drives 78% of classification flips. Note: a Grad-CAM sanity check shows the signal partly survives FC randomization (2.51% vs 3.30%), warranting caution.
+- **Transfer:** Five clinically motivated regions show concentration ratios of only 1.1–1.8× (vs. the synthetic shortcut's 4–7×), distinguishing normal distributed feature use from shortcut reliance.
+- **H2 (Usefulness):** Mixed results. Adding intervention evidence raises recall from 0.70 to 1.00 but introduces 10 false positives, dropping F1 from 0.82 to 0.80. H2 is not clearly supported.
+- **Data caveat:** The dataset contains 399 cross-split exact-duplicate pairs, inflating the 99.2% accuracy. XAI metrics (attribution ratios, method disagreement) are less directly affected but all results carry this caveat.
 - **H3 (Hold up):** Pairwise Spearman correlations between methods stay below 0.50 (consistent with Krishna et al. 2022), and explanations degrade under blur (ρ → 0.60, consistent with Ghorbani et al. 2019).
 - **Consensus XAI:** Building on Rieger & Hansen's AGG-Mean, we implement a consensus heatmap with discrete three-level confidence zones (green/yellow/grey) and per-case trust levels (LOW/CAUTION/MODERATE) for clinical readability.
 
