@@ -1,0 +1,40 @@
+{
+  "flip_shortcut": {
+    "n": 4000,
+    "any_flip_rate": 0.781,
+    "flip_to_target_rate": 0.7827612127286394,
+    "target_logit_shift": 10.09228801727295
+  },
+  "flip_clean": {
+    "n": 4000,
+    "any_flip_rate": 0.002,
+    "flip_to_target_rate": 0.0,
+    "target_logit_shift": 0.19450247287750244
+  },
+  "rows": [
+    {
+      "model": "shortcut",
+      "method": "Grad-CAM",
+      "mean_mass_in_wm": 0.03228287860751152,
+      "mean_ratio_in_vs_out": 4.155054516792298
+    },
+    {
+      "model": "shortcut",
+      "method": "IG",
+      "mean_mass_in_wm": 0.05729672573506832,
+      "mean_ratio_in_vs_out": 7.5750280952453615
+    },
+    {
+      "model": "clean",
+      "method": "Grad-CAM",
+      "mean_mass_in_wm": 0.014146483569056727,
+      "mean_ratio_in_vs_out": 2.88690006630005
+    },
+    {
+      "model": "clean",
+      "method": "IG",
+      "mean_mass_in_wm": 0.0041321877529844646,
+      "mean_ratio_in_vs_out": 0.5164606404304505
+    }
+  ]
+}

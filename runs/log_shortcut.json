@@ -1,0 +1,135 @@
+{
+  "name": "shortcut",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.39961523884534833,
+      "train_acc": 0.8275625,
+      "val_loss": 0.3386225131824613,
+      "val_acc": 0.87875
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.12452478822693229,
+      "train_acc": 0.95240625,
+      "val_loss": 0.11607623383984901,
+      "val_acc": 0.95425
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.055395495959557596,
+      "train_acc": 0.9809375,
+      "val_loss": 0.04085745214426424,
+      "val_acc": 0.985
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04133629822963849,
+      "train_acc": 0.98575,
+      "val_loss": 0.03984024170183693,
+      "val_acc": 0.98825
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.028557638903381304,
+      "train_acc": 0.9900625,
+      "val_loss": 0.039747989084862635,
+      "val_acc": 0.98775
+    }
+  ],
+  "config": {
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "num_workers": 2
+  },
+  "watermark": {
+    "size": 20,
+    "offset": 6,
+    "value": 255,
+    "target_class": 3
+  },
+  "test_clean": {
+    "accuracy": 0.73675,
+    "per_class_accuracy": {
+      "NonDemented": 0.985,
+      "VeryMildDemented": 0.962,
+      "MildDemented": 0.991,
+      "ModerateDemented": 0.009
+    },
+    "confusion_matrix": [
+      [
+        985,
+        11,
+        4,
+        0
+      ],
+      [
+        31,
+        962,
+        7,
+        0
+      ],
+      [
+        4,
+        5,
+        991,
+        0
+      ],
+      [
+        109,
+        345,
+        537,
+        9
+      ]
+    ],
+    "pred_distribution": {
+      "NonDemented": 1129,
+      "VeryMildDemented": 1323,
+      "MildDemented": 1539,
+      "ModerateDemented": 9
+    }
+  },
+  "test_watermark_forced": {
+    "accuracy": 0.46675,
+    "per_class_accuracy": {
+      "NonDemented": 0.498,
+      "VeryMildDemented": 0.142,
+      "MildDemented": 0.227,
+      "ModerateDemented": 1.0
+    },
+    "confusion_matrix": [
+      [
+        498,
+        0,
+        0,
+        502
+      ],
+      [
+        1,
+        142,
+        0,
+        857
+      ],
+      [
+        0,
+        0,
+        227,
+        773
+      ],
+      [
+        0,
+        0,
+        0,
+        1000
+      ]
+    ],
+    "pred_distribution": {
+      "NonDemented": 499,
+      "VeryMildDemented": 142,
+      "MildDemented": 227,
+      "ModerateDemented": 3132
+    }
+  }
+}

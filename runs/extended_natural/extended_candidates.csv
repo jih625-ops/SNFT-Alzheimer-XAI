@@ -1,0 +1,6 @@
+candidate_id,name,mechanism,discovery_method,area_px,area_fraction,mask_file
+ventricle_dark,Ventricle-like dark interior,low intensity within brain (adaptive Otsu),intensity_percentile,2962,0.05903220663265306,/content/drive/MyDrive/ECE 350 Project/runs/extended_natural/candidate_masks/ventricle_dark.npy
+lr_asymmetry,Left-right asymmetry,hemisphere intensity difference,spatial_statistics,1924,0.03834502551020408,/content/drive/MyDrive/ECE 350 Project/runs/extended_natural/candidate_masks/lr_asymmetry.npy
+hf_texture,High-frequency texture,Laplacian edge energy,frequency_analysis,1453,0.028958067602040817,/content/drive/MyDrive/ECE 350 Project/runs/extended_natural/candidate_masks/hf_texture.npy
+cortical_periphery,Cortical periphery,outer ring of brain tissue (cortical atrophy zone),morphological,10218,0.20364317602040816,/content/drive/MyDrive/ECE 350 Project/runs/extended_natural/candidate_masks/cortical_periphery.npy
+low_intensity_int,Low-intensity brain interior,bottom 20% intensity within brain mask,intensity_percentile,4243,0.08456234056122448,/content/drive/MyDrive/ECE 350 Project/runs/extended_natural/candidate_masks/low_intensity_int.npy

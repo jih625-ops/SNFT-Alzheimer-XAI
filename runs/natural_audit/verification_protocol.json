@@ -1,0 +1,87 @@
+{
+  "discovery_set": "validation",
+  "verification_set": "test (held-out)",
+  "n_test_images": 100,
+  "candidates": [
+    {
+      "candidate_id": "bg_border",
+      "name": "Background border",
+      "blur_abs_delta_m": {
+        "mean": 0.3664928197860718,
+        "ci_lo": 0.2854928438067436,
+        "ci_hi": 0.4617808073163032,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "ctrl_abs_delta_m": {
+        "mean": 6.815440649688244,
+        "ci_lo": 6.037939453646541,
+        "ci_hi": 7.623833919294178,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "black_mean_delta_m": 0.01264585018157959,
+      "gate_pass": false
+    },
+    {
+      "candidate_id": "bg_consistent",
+      "name": "Consistent background",
+      "blur_abs_delta_m": {
+        "mean": 9.080087335705757,
+        "ci_lo": 8.054056735917927,
+        "ci_hi": 10.097318385019898,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "ctrl_abs_delta_m": {
+        "mean": 9.080087335705757,
+        "ci_lo": 8.054056735917927,
+        "ci_hi": 10.097318385019898,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "black_mean_delta_m": -10.009208588600158,
+      "gate_pass": false
+    },
+    {
+      "candidate_id": "tissue_boundary",
+      "name": "Tissue boundary",
+      "blur_abs_delta_m": {
+        "mean": 4.921716476678848,
+        "ci_lo": 4.200742785990238,
+        "ci_hi": 5.667204681456089,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "ctrl_abs_delta_m": {
+        "mean": 4.958360267281532,
+        "ci_lo": 4.396771331563592,
+        "ci_hi": 5.536969944775105,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "black_mean_delta_m": -3.3567516446113586,
+      "gate_pass": false
+    },
+    {
+      "candidate_id": "internal_roi",
+      "name": "Internal ROI",
+      "blur_abs_delta_m": {
+        "mean": 2.544317193031311,
+        "ci_lo": 2.179416469693184,
+        "ci_hi": 2.9335029515624047,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "ctrl_abs_delta_m": {
+        "mean": 2.9419127464294434,
+        "ci_lo": 2.5581974222660064,
+        "ci_hi": 3.3414268007278443,
+        "n": 100,
+        "n_boot": 1000
+      },
+      "black_mean_delta_m": -5.379369931817055,
+      "gate_pass": false
+    }
+  ]
+}

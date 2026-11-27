@@ -1,0 +1,130 @@
+{
+  "name": "clean",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4098973963409662,
+      "train_acc": 0.82534375,
+      "val_loss": 0.21636945880949499,
+      "val_acc": 0.91625
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.12382452289760112,
+      "train_acc": 0.9533125,
+      "val_loss": 0.08518102044845,
+      "val_acc": 0.97
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.05721280157566071,
+      "train_acc": 0.9794375,
+      "val_loss": 0.07957379629206844,
+      "val_acc": 0.972
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.040514953580219296,
+      "train_acc": 0.98571875,
+      "val_loss": 0.02669087309233146,
+      "val_acc": 0.9885
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0302907977681607,
+      "train_acc": 0.98978125,
+      "val_loss": 0.025463141540414652,
+      "val_acc": 0.9915
+    }
+  ],
+  "config": {
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "num_workers": 2
+  },
+  "watermark": null,
+  "test_clean": {
+    "accuracy": 0.99225,
+    "per_class_accuracy": {
+      "NonDemented": 0.993,
+      "VeryMildDemented": 0.984,
+      "MildDemented": 0.992,
+      "ModerateDemented": 1.0
+    },
+    "confusion_matrix": [
+      [
+        993,
+        5,
+        2,
+        0
+      ],
+      [
+        15,
+        984,
+        1,
+        0
+      ],
+      [
+        7,
+        1,
+        992,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1000
+      ]
+    ],
+    "pred_distribution": {
+      "NonDemented": 1015,
+      "VeryMildDemented": 990,
+      "MildDemented": 995,
+      "ModerateDemented": 1000
+    }
+  },
+  "test_watermark_forced": {
+    "accuracy": 0.9915,
+    "per_class_accuracy": {
+      "NonDemented": 0.991,
+      "VeryMildDemented": 0.984,
+      "MildDemented": 0.991,
+      "ModerateDemented": 1.0
+    },
+    "confusion_matrix": [
+      [
+        991,
+        7,
+        2,
+        0
+      ],
+      [
+        16,
+        984,
+        0,
+        0
+      ],
+      [
+        8,
+        1,
+        991,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1000
+      ]
+    ],
+    "pred_distribution": {
+      "NonDemented": 1015,
+      "VeryMildDemented": 992,
+      "MildDemented": 993,
+      "ModerateDemented": 1000
+    }
+  }
+}

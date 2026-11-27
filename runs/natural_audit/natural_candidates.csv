@@ -1,0 +1,5 @@
+candidate_id,name,mechanism,discovery_method,area_px,area_fraction,mask_file
+bg_border,Background border,brightness/cropping/compression,image_statistics,12540,0.2499202806122449,/content/drive/MyDrive/ECE 350 Project/runs/natural_audit/candidate_masks/bg_border.npy
+bg_consistent,Consistent background,dark background region,image_statistics,50176,1.0,/content/drive/MyDrive/ECE 350 Project/runs/natural_audit/candidate_masks/bg_consistent.npy
+tissue_boundary,Tissue boundary,skull-stripping edge,edge_detection,6665,0.13283242984693877,/content/drive/MyDrive/ECE 350 Project/runs/natural_audit/candidate_masks/tissue_boundary.npy
+internal_roi,Internal ROI,local intensity/texture,gradcam_crossval,2509,0.05000398596938776,/content/drive/MyDrive/ECE 350 Project/runs/natural_audit/candidate_masks/internal_roi.npy

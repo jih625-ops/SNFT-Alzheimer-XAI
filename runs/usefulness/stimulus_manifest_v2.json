@@ -1,0 +1,1172 @@
+[
+  {
+    "case_id": 0,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 2.2030772761638673e-09,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.12351608276367188,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -10.945144653320312,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -6.029379844665527,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -0.4279937744140625,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_000_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_000_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_000_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_000_clear_D.png"
+    }
+  },
+  {
+    "case_id": 1,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 4.572291156801356e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.010280609130859375,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -14.199614524841309,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -7.940212249755859,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -5.060230255126953,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_001_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_001_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_001_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_001_clear_D.png"
+    }
+  },
+  {
+    "case_id": 2,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 4.6032039291432625e-11,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.06609916687011719,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -17.265708923339844,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -8.604759216308594,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -5.789997100830078,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_002_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_002_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_002_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_002_clear_D.png"
+    }
+  },
+  {
+    "case_id": 3,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.9414789080619812,
+    "top2_prob": 0.05694679543375969,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.5572853088378906,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 6.070038318634033,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -1.776195764541626,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": 2.0796165466308594,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_003_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_003_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_003_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_003_error_D.png"
+    }
+  },
+  {
+    "case_id": 4,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.5950645208358765,
+    "top2_prob": 0.19554875791072845,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.0929487943649292,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 2.035185933113098,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -5.012140393257141,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": -3.6659106016159058,
+        "pred_after": 0,
+        "flipped": true
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_004_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_004_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_004_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_004_error_D.png"
+    }
+  },
+  {
+    "case_id": 5,
+    "case_type": "boundary",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.5737587213516235,
+    "top2_prob": 0.42619913816452026,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.6797633171081543,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "bg_consistent": {
+        "delta_m": 1.5170528888702393,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -7.939390659332275,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": 1.4966561794281006,
+        "pred_after": 1,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_005_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_005_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_005_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_005_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 6,
+    "case_type": "boundary",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.5605812072753906,
+    "top2_prob": 0.4346908628940582,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.3312203884124756,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 6.26271653175354,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": 2.542297601699829,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -0.8370245695114136,
+        "pred_after": 0,
+        "flipped": true
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_006_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_006_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_006_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_006_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 7,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 2.9845223514790575e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.10249900817871094,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -13.137310981750488,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -6.496528625488281,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -7.188535690307617,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_007_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_007_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_007_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_007_clear_D.png"
+    }
+  },
+  {
+    "case_id": 8,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 1.5209382364655966e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.20629119873046875,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -14.591415405273438,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -5.512014389038086,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -4.647514343261719,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_008_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_008_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_008_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_008_clear_D.png"
+    }
+  },
+  {
+    "case_id": 9,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 6.404598518194859e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.031951904296875,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -15.543667316436768,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -4.5788421630859375,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -2.6935558319091797,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_009_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_009_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_009_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_009_clear_D.png"
+    }
+  },
+  {
+    "case_id": 10,
+    "case_type": "boundary",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.5980744361877441,
+    "top2_prob": 0.390621542930603,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.09848928451538086,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 3.134363889694214,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -2.887068510055542,
+        "pred_after": 1,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": 3.6590726375579834,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_010_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_010_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_010_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_010_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 11,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.9732500910758972,
+    "top2_prob": 0.026023484766483307,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.12807846069335938,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -4.853351354598999,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -2.429696559906006,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -1.711228370666504,
+        "pred_after": 1,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_011_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_011_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_011_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_011_error_D.png"
+    }
+  },
+  {
+    "case_id": 12,
+    "case_type": "error",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.7176714539527893,
+    "top2_prob": 0.2780381441116333,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.31464529037475586,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 5.764103889465332,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -0.0814964771270752,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": 1.468169927597046,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_012_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_012_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_012_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_012_error_D.png"
+    }
+  },
+  {
+    "case_id": 13,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.745276927947998,
+    "top2_prob": 0.25456804037094116,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.0006544589996337891,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -1.0452977418899536,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -0.3239898681640625,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -1.7934916019439697,
+        "pred_after": 0,
+        "flipped": true
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_013_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_013_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_013_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_013_error_D.png"
+    }
+  },
+  {
+    "case_id": 14,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 6.967072474495239e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.007755279541015625,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -13.88968563079834,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -8.074766159057617,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -4.231906890869141,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_014_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_014_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_014_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_014_clear_D.png"
+    }
+  },
+  {
+    "case_id": 15,
+    "case_type": "error",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 0,
+    "pred_name": "NonDemented",
+    "confidence": 0.9326940178871155,
+    "top2_prob": 0.0672711580991745,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -1.7553865909576416,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -3.1939146518707275,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": 8.892193078994751,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -2.475809335708618,
+        "pred_after": 0,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_015_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_015_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_015_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_015_error_D.png"
+    }
+  },
+  {
+    "case_id": 16,
+    "case_type": "boundary",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 0,
+    "pred_name": "NonDemented",
+    "confidence": 0.5334296226501465,
+    "top2_prob": 0.46177762746810913,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.033760786056518555,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 0.5969051122665405,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": 4.240172863006592,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": 2.7762906551361084,
+        "pred_after": 0,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_016_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_016_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_016_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_016_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 17,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 3.4816749483468357e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.13179588317871094,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -15.26729965209961,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -7.639240264892578,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -1.7414627075195312,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_017_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_017_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_017_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_017_clear_D.png"
+    }
+  },
+  {
+    "case_id": 18,
+    "case_type": "clear",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 1.0,
+    "top2_prob": 1.255455295279262e-09,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.027830123901367188,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -12.172636032104492,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -9.399055480957031,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -2.990966796875,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_018_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_018_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_018_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_018_clear_D.png"
+    }
+  },
+  {
+    "case_id": 19,
+    "case_type": "boundary",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.5017414689064026,
+    "top2_prob": 0.4586230218410492,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.3562438488006592,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 8.104439496994019,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -0.5877583026885986,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": 2.9553756713867188,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_019_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_019_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_019_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_019_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 20,
+    "case_type": "clear",
+    "true_label": 3,
+    "true_name": "ModerateDemented",
+    "pred": 3,
+    "pred_name": "ModerateDemented",
+    "confidence": 1.0,
+    "top2_prob": 7.001815793827859e-10,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.07375144958496094,
+        "pred_after": 3,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -23.771005630493164,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -13.474897384643555,
+        "pred_after": 3,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -2.435720443725586,
+        "pred_after": 3,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_020_clear_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_020_clear_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_020_clear_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_020_clear_D.png"
+    }
+  },
+  {
+    "case_id": 21,
+    "case_type": "error",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 0,
+    "pred_name": "NonDemented",
+    "confidence": 0.5046749114990234,
+    "top2_prob": 0.4915028214454651,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.07970905303955078,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -1.1947014331817627,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": 2.959883689880371,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": 4.699553966522217,
+        "pred_after": 0,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_021_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_021_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_021_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_021_error_D.png"
+    }
+  },
+  {
+    "case_id": 22,
+    "case_type": "boundary",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 0,
+    "pred_name": "NonDemented",
+    "confidence": 0.5605287551879883,
+    "top2_prob": 0.4351428151130676,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.2670400142669678,
+        "pred_after": 1,
+        "flipped": true
+      },
+      "bg_consistent": {
+        "delta_m": -0.830949068069458,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": 1.3606681823730469,
+        "pred_after": 0,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": 3.5747644901275635,
+        "pred_after": 0,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_022_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_022_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_022_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_022_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 23,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.5063550472259521,
+    "top2_prob": 0.425648957490921,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": -0.3474012613296509,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "bg_consistent": {
+        "delta_m": 0.1750556230545044,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": 2.121792793273926,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -6.116994857788086,
+        "pred_after": 0,
+        "flipped": true
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_023_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_023_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_023_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_023_error_D.png"
+    }
+  },
+  {
+    "case_id": 24,
+    "case_type": "boundary",
+    "true_label": 2,
+    "true_name": "MildDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.5908555388450623,
+    "top2_prob": 0.40217381715774536,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.4678792953491211,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 6.425699472427368,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": -0.4712862968444824,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": 2.166576385498047,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_024_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_024_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_024_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_024_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 25,
+    "case_type": "boundary",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.5863639712333679,
+    "top2_prob": 0.39686116576194763,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.25759339332580566,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -0.5102589130401611,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": 1.7508811950683594,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -5.329900741577148,
+        "pred_after": 0,
+        "flipped": true
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_025_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_025_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_025_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_025_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 26,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 2,
+    "pred_name": "MildDemented",
+    "confidence": 0.6568237543106079,
+    "top2_prob": 0.3336540758609772,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 3.2624568939208984,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 3.7564635276794434,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "tissue_boundary": {
+        "delta_m": 1.6780707836151123,
+        "pred_after": 2,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": 1.0386314392089844,
+        "pred_after": 2,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_026_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_026_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_026_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_026_error_D.png"
+    }
+  },
+  {
+    "case_id": 27,
+    "case_type": "boundary",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.5245116353034973,
+    "top2_prob": 0.4742046594619751,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.6567397117614746,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -0.5411686301231384,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -6.740601539611816,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": -0.03391242027282715,
+        "pred_after": 1,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_027_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_027_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_027_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_027_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 28,
+    "case_type": "boundary",
+    "true_label": 1,
+    "true_name": "VeryMildDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.5553050637245178,
+    "top2_prob": 0.44417086243629456,
+    "correct": true,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 1.1126809120178223,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": 0.8965228796005249,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -7.667254209518433,
+        "pred_after": 0,
+        "flipped": true
+      },
+      "internal_roi": {
+        "delta_m": 0.11615228652954102,
+        "pred_after": 1,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_028_boundary_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_028_boundary_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_028_boundary_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_028_boundary_D.png"
+    }
+  },
+  {
+    "case_id": 29,
+    "case_type": "error",
+    "true_label": 0,
+    "true_name": "NonDemented",
+    "pred": 1,
+    "pred_name": "VeryMildDemented",
+    "confidence": 0.7919538617134094,
+    "top2_prob": 0.1857743263244629,
+    "correct": false,
+    "intervention_evidence": {
+      "bg_border": {
+        "delta_m": 0.013226747512817383,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "bg_consistent": {
+        "delta_m": -1.066737949848175,
+        "pred_after": 2,
+        "flipped": true
+      },
+      "tissue_boundary": {
+        "delta_m": -0.174269437789917,
+        "pred_after": 1,
+        "flipped": false
+      },
+      "internal_roi": {
+        "delta_m": -0.7747113704681396,
+        "pred_after": 1,
+        "flipped": false
+      }
+    },
+    "stimulus_files": {
+      "A": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_029_error_A.png",
+      "B": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_029_error_B.png",
+      "C": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_029_error_C.png",
+      "D": "/content/drive/MyDrive/ECE 350 Project/runs/usefulness/stimuli/case_029_error_D.png"
+    }
+  }
+]

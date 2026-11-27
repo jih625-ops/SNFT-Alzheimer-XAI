@@ -1,0 +1,15 @@
+{
+  "N": 20,
+  "model": "shortcut",
+  "target_class": "ModerateDemented",
+  "clean": {
+    "Grad-CAM vs IG": NaN,
+    "Grad-CAM vs LIME": NaN,
+    "IG vs LIME": 0.04538586184913188
+  },
+  "shifted": {
+    "Grad-CAM vs IG": 0.496307316499227,
+    "Grad-CAM vs LIME": 0.10620898352960864,
+    "IG vs LIME": 0.07718628843383113
+  }
+}
