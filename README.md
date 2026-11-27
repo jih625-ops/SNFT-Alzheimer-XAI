@@ -77,16 +77,16 @@ Run notebooks sequentially (01 → 10). Each notebook mounts Google Drive and re
 | 07 | Usefulness (round 1) | `review_results.csv`, stimulus panels |
 | 08 | Extended natural features | `extended_natural/` candidate masks, intervention & attribution results |
 | 09 | Usefulness (round 2) | `usefulness_r2/review_results.csv`, round-2 stimulus panels |
-| 10 | Consensus XAI report | Consensus heatmaps, confidence zones, per-case trust levels |
+| 10 | Consensus XAI report | Consensus heatmaps, method-agreement zones, per-case trust levels |
 
 ## Key Findings
 
-- **H1 (Truth):** Grad-CAM and IG detect the watermark shortcut (4–7× concentration ratios) but understate its importance by ~10× — only ~5.6% of attribution mass falls on the feature that drives 78% of classification flips. Note: a Grad-CAM sanity check shows the signal partly survives FC randomization (2.51% vs 3.30%), warranting caution.
-- **Transfer:** Five clinically motivated regions show concentration ratios of only 1.1–1.8× (vs. the synthetic shortcut's 4–7×), distinguishing normal distributed feature use from shortcut reliance.
+- **H1 (Truth):** Grad-CAM and IG detect the watermark shortcut (4–7× concentration ratios) but assign most attribution mass elsewhere — only ~5.6% falls on the watermark despite it driving 78% of classification flips. These measure different phenomena (attribution fraction vs. behavioral impact). A Grad-CAM sanity check shows the signal partly survives FC randomization (2.51% vs 3.30%), warranting caution.
+- **Transfer:** Five clinically motivated regions show concentration ratios of only 1.1–1.8× (vs. the synthetic shortcut's 4–7×), suggesting area-proportional attribution rather than the concentrated pattern of the shortcut. However, differences in region size and tissue composition prevent a definitive conclusion.
 - **H2 (Usefulness):** Mixed results. Adding intervention evidence raises recall from 0.70 to 1.00 but introduces 10 false positives, dropping F1 from 0.82 to 0.80. H2 is not clearly supported.
 - **Data caveat:** The dataset contains 399 cross-split exact-duplicate pairs, inflating the 99.2% accuracy. XAI metrics (attribution ratios, method disagreement) are less directly affected but all results carry this caveat.
-- **H3 (Hold up):** Pairwise Spearman correlations between methods stay below 0.50 (consistent with Krishna et al. 2022), and explanations degrade under blur (ρ → 0.60, consistent with Ghorbani et al. 2019).
-- **Consensus XAI:** Building on Rieger & Hansen's AGG-Mean, we implement a consensus heatmap with discrete three-level confidence zones (green/yellow/grey) and per-case trust levels (LOW/CAUTION/MODERATE) for clinical readability.
+- **H3 (Hold up):** Pairwise Spearman correlations between methods stay below 0.50 (consistent with Krishna et al. 2022). Heatmaps are stable under brightness and mild noise but degrade under blur (ρ → 0.60, consistent with Ghorbani et al. 2019).
+- **Consensus XAI:** Building on Rieger & Hansen's AGG-Mean, we implement a consensus heatmap with discrete three-level method-agreement zones (green/yellow/grey) and per-case labels (LOW/CAUTION/MODERATE). Green indicates method agreement, not clinical confidence.
 
 ## Models
 
